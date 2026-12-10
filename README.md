@@ -381,10 +381,7 @@ You can run Beaker tests with:
 
 ```bash
 bundle exec rake spec_prep
-BEAKER_destroy=onpass bundle exec rake beaker:centos7
-BEAKER_destroy=onpass bundle exec rake beaker:oel7
-BEAKER_destroy=onpass bundle exec rake beaker:ubuntu1804
-BEAKER_destroy=onpass bundle exec rake beaker:debian10
+BEAKER_destroy=onpass bundle exec rake beaker
 ```
 
 We recommend specifying `BEAKER_destroy=onpass` as it will keep the
